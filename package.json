@@ -7,7 +7,7 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "test": "node --test src/ party/",
+    "test": "node --test \"src/**/*.test.js\" \"party/**/*.test.js\"",
     "server": "wrangler dev --port 1999 --ip 0.0.0.0", "deploy-server": "wrangler deploy",
     "fake-player": "node scripts/fake-player.mjs"
   },
