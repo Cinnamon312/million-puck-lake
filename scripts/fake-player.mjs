@@ -2,7 +2,7 @@
 // node scripts/fake-player.mjs CODE [host]   - skates in a circle near the first player and shoots the puck gun at them
 const [code, host = '127.0.0.1:1999'] = process.argv.slice(2);
 if (!code) { console.log('usage: node scripts/fake-player.mjs CODE [host]'); process.exit(1); }
-const ws = new WebSocket(`ws://${host}/parties/main/${code}?_pk=fake${Date.now()}`);
+const ws = new WebSocket(`${/^(127\.|localhost|192\.168\.)/.test(host) ? "ws" : "wss"}://${host}/parties/main/${code}?_pk=fake${Date.now()}`);
 let target = null, t = 0, me = { x: 0, z: 100 }, score = 0;
 const send = m => ws.readyState === 1 && ws.send(JSON.stringify(m));
 ws.onopen = () => send({ t: 'hello', name: 'Test Dummy' });
