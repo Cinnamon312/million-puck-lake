@@ -1,0 +1,153 @@
+{
+  "id": "vm_snowman_trap",
+  "category": "weapons",
+  "style": "cozy-winter-sunset",
+  "budget_tris": 6000,
+  "tier": "prop",
+  "size_studs": [
+    0.36,
+    0.99,
+    0.97
+  ],
+  "intent": "First-person snowman trap on a pressure plate in a knit mitten",
+  "fill_range": [
+    0.03,
+    0.9
+  ],
+  "max_complexity": 14.0,
+  "max_materials": 9,
+  "allow_see_through": true,
+  "version": 1,
+  "hash": "9dcf9361faae",
+  "status": "experimental",
+  "review": null,
+  "tris": 4100,
+  "materials": [
+    "Carrot",
+    "Cuff",
+    "Dark",
+    "Glow",
+    "Mitten",
+    "Red",
+    "Sleeve",
+    "Snow",
+    "Wood"
+  ],
+  "units": "1 unit = 1 stud; base at y=0, centred; front = Roblox -Z",
+  "parts": [
+    {
+      "name": "Snow",
+      "material": "SmoothPlastic",
+      "color": "#F2F6FF",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 960,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Dark",
+      "material": "SmoothPlastic",
+      "color": "#2A2B30",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 1090,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Carrot",
+      "material": "SmoothPlastic",
+      "color": "#F08A24",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 92,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Wood",
+      "material": "SmoothPlastic",
+      "color": "#5E3A24",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 368,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Red",
+      "material": "SmoothPlastic",
+      "color": "#C8372D",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 324,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Glow",
+      "material": "SmoothPlastic",
+      "color": "#8FE3FF",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 22,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Mitten",
+      "material": "SmoothPlastic",
+      "color": "#D8453A",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 348,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Cuff",
+      "material": "SmoothPlastic",
+      "color": "#F2EBDD",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 536,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Sleeve",
+      "material": "SmoothPlastic",
+      "color": "#2F6FC9",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 360,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    }
+  ],
+  "files": {
+    "blend": "vm_snowman_trap.blend",
+    "glb": "export/vm_snowman_trap.glb",
+    "preview_json": "export/vm_snowman_trap.preview.json",
+    "previews": {
+      "three_quarter": "previews/three_quarter.png",
+      "side": "previews/side.png",
+      "back": "previews/back.png",
+      "closeup": "previews/closeup.png"
+    },
+    "sheet": "previews/sheet.png"
+  },
+  "textures": [],
+  "roblox_asset_id": null,
+  "qa": "PASS"
+}

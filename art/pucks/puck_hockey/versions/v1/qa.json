@@ -1,0 +1,51 @@
+{
+  "errors": [],
+  "warnings": [],
+  "stats": {
+    "tris": 292,
+    "quads": 126,
+    "ngons": 2,
+    "materials": [
+      "PrintCream",
+      "PrintRed",
+      "Rubber"
+    ],
+    "objects": 3,
+    "islands": 2,
+    "non_manifold_edges": 0,
+    "flipped": 0,
+    "slivers": 0,
+    "self_intersections": 0,
+    "spikes": 0,
+    "hard_edges": 0,
+    "floating": 0,
+    "size_studs": [
+      0.34,
+      0.33,
+      0.07
+    ]
+  },
+  "where": [],
+  "silhouette": {
+    "three_quarter": {
+      "fill": 0.819,
+      "complexity": 1.0,
+      "aspect": 1.82,
+      "hole_px": 0
+    },
+    "side": {
+      "fill": 0.863,
+      "complexity": 1.41,
+      "aspect": 3.06,
+      "hole_px": 0
+    },
+    "back": {
+      "fill": 0.83,
+      "complexity": 1.1,
+      "aspect": 2.14,
+      "hole_px": 0
+    }
+  },
+  "glb_check": [],
+  "verdict": "PASS"
+}

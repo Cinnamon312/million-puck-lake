@@ -1,0 +1,56 @@
+{
+  "errors": [],
+  "warnings": [],
+  "stats": {
+    "tris": 3360,
+    "quads": 1392,
+    "ngons": 24,
+    "materials": [
+      "Cuff",
+      "Decal",
+      "Inlay",
+      "Mitten",
+      "Sleeve",
+      "TapeBlack",
+      "TapeWhite",
+      "Wood"
+    ],
+    "objects": 8,
+    "islands": 33,
+    "non_manifold_edges": 0,
+    "flipped": 0,
+    "slivers": 0,
+    "self_intersections": 0,
+    "spikes": 0,
+    "hard_edges": 0,
+    "floating": 0,
+    "size_studs": [
+      1.02,
+      1.98,
+      0.52
+    ]
+  },
+  "where": [],
+  "silhouette": {
+    "three_quarter": {
+      "fill": 0.191,
+      "complexity": 5.79,
+      "aspect": 2.6,
+      "hole_px": 20
+    },
+    "side": {
+      "fill": 0.322,
+      "complexity": 4.46,
+      "aspect": 3.51,
+      "hole_px": 0
+    },
+    "back": {
+      "fill": 0.284,
+      "complexity": 5.18,
+      "aspect": 1.92,
+      "hole_px": 1563
+    }
+  },
+  "glb_check": [],
+  "verdict": "PASS"
+}

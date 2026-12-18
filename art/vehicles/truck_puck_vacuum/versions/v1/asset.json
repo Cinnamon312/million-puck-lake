@@ -1,0 +1,125 @@
+{
+  "id": "truck_puck_vacuum",
+  "category": "vehicles",
+  "style": "cozy-winter-sunset",
+  "budget_tris": 15000,
+  "tier": "hero",
+  "size_studs": [
+    3.12,
+    7.6,
+    3.27
+  ],
+  "intent": "Yellow puck-vacuum truck: cab-over, silver tank, giant corrugated hose",
+  "max_materials": 7,
+  "allow_see_through": true,
+  "max_complexity": 8.0,
+  "version": 1,
+  "hash": "29adc85c37f3",
+  "status": "experimental",
+  "review": null,
+  "tris": 12324,
+  "materials": [
+    "Dark",
+    "Lamp",
+    "Signal",
+    "Steel",
+    "Tank",
+    "Tire",
+    "Yellow"
+  ],
+  "units": "1 unit = 1 stud; base at y=0, centred; front = Roblox -Z",
+  "parts": [
+    {
+      "name": "Yellow",
+      "material": "SmoothPlastic",
+      "color": "#F2B42A",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 3752,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Dark",
+      "material": "SmoothPlastic",
+      "color": "#2A2C33",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 2224,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Steel",
+      "material": "SmoothPlastic",
+      "color": "#9AA4B4",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 2488,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Tank",
+      "material": "SmoothPlastic",
+      "color": "#D7DEE8",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 236,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Lamp",
+      "material": "SmoothPlastic",
+      "color": "#FFF2C8",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 232,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Signal",
+      "material": "SmoothPlastic",
+      "color": "#FF7A2C",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 232,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Tire",
+      "material": "SmoothPlastic",
+      "color": "#2A2B30",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 3160,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    }
+  ],
+  "files": {
+    "blend": "truck_puck_vacuum.blend",
+    "glb": "export/truck_puck_vacuum.glb",
+    "preview_json": "export/truck_puck_vacuum.preview.json",
+    "previews": {
+      "three_quarter": "previews/three_quarter.png",
+      "side": "previews/side.png",
+      "back": "previews/back.png",
+      "closeup": "previews/closeup.png"
+    },
+    "sheet": "previews/sheet.png"
+  },
+  "textures": [],
+  "roblox_asset_id": null,
+  "qa": "PASS"
+}

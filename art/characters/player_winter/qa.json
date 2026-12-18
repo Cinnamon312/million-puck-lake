@@ -1,0 +1,57 @@
+{
+  "errors": [],
+  "warnings": [],
+  "stats": {
+    "tris": 10344,
+    "quads": 3776,
+    "ngons": 83,
+    "materials": [
+      "Blush",
+      "Cream",
+      "Dark",
+      "Jacket",
+      "Knit",
+      "Pants",
+      "Scarf",
+      "Skin",
+      "Steel"
+    ],
+    "objects": 9,
+    "islands": 86,
+    "non_manifold_edges": 0,
+    "flipped": 0,
+    "slivers": 0,
+    "self_intersections": 0,
+    "spikes": 0,
+    "hard_edges": 0,
+    "floating": 0,
+    "size_studs": [
+      1.02,
+      0.43,
+      2.01
+    ]
+  },
+  "where": [],
+  "silhouette": {
+    "three_quarter": {
+      "fill": 0.524,
+      "complexity": 3.27,
+      "aspect": 0.42,
+      "hole_px": 0
+    },
+    "side": {
+      "fill": 0.643,
+      "complexity": 3.79,
+      "aspect": 0.21,
+      "hole_px": 0
+    },
+    "back": {
+      "fill": 0.467,
+      "complexity": 4.69,
+      "aspect": 0.48,
+      "hole_px": 23
+    }
+  },
+  "glb_check": [],
+  "verdict": "PASS"
+}

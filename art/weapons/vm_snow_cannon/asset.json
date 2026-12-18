@@ -1,0 +1,141 @@
+{
+  "id": "vm_snow_cannon",
+  "category": "weapons",
+  "style": "cozy-winter-sunset",
+  "budget_tris": 6000,
+  "tier": "prop",
+  "size_studs": [
+    0.74,
+    1.6,
+    0.78
+  ],
+  "intent": "First-person orange snow-cannon blower with a snow hopper, in knit mittens",
+  "fill_range": [
+    0.03,
+    0.9
+  ],
+  "max_complexity": 14.0,
+  "max_materials": 8,
+  "allow_see_through": true,
+  "version": 1,
+  "hash": "b09d7dd38e97",
+  "status": "experimental",
+  "review": null,
+  "tris": 5726,
+  "materials": [
+    "Accent",
+    "Body",
+    "Cuff",
+    "Dark",
+    "Mitten",
+    "Sleeve",
+    "Snow",
+    "Steel"
+  ],
+  "units": "1 unit = 1 stud; base at y=0, centred; front = Roblox -Z",
+  "parts": [
+    {
+      "name": "Body",
+      "material": "SmoothPlastic",
+      "color": "#F08A24",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 664,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Dark",
+      "material": "SmoothPlastic",
+      "color": "#2C2E35",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 362,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Steel",
+      "material": "SmoothPlastic",
+      "color": "#9AA4B4",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 906,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Snow",
+      "material": "SmoothPlastic",
+      "color": "#F2F6FF",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 1238,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Accent",
+      "material": "SmoothPlastic",
+      "color": "#C8372D",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 124,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Mitten",
+      "material": "SmoothPlastic",
+      "color": "#D8453A",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 696,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Cuff",
+      "material": "SmoothPlastic",
+      "color": "#F2EBDD",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 1016,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Sleeve",
+      "material": "SmoothPlastic",
+      "color": "#2F6FC9",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 720,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    }
+  ],
+  "files": {
+    "blend": "vm_snow_cannon.blend",
+    "glb": "export/vm_snow_cannon.glb",
+    "preview_json": "export/vm_snow_cannon.preview.json",
+    "previews": {
+      "three_quarter": "previews/three_quarter.png",
+      "side": "previews/side.png",
+      "back": "previews/back.png",
+      "closeup": "previews/closeup.png"
+    },
+    "sheet": "previews/sheet.png"
+  },
+  "textures": [],
+  "roblox_asset_id": null,
+  "qa": "PASS"
+}

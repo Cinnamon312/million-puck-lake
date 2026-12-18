@@ -1,0 +1,55 @@
+{
+  "errors": [],
+  "warnings": [],
+  "stats": {
+    "tris": 5300,
+    "quads": 2246,
+    "ngons": 52,
+    "materials": [
+      "Blue",
+      "Dark",
+      "Lamp",
+      "Signal",
+      "Steel",
+      "Towel",
+      "White"
+    ],
+    "objects": 7,
+    "islands": 45,
+    "non_manifold_edges": 0,
+    "flipped": 0,
+    "slivers": 0,
+    "self_intersections": 0,
+    "spikes": 0,
+    "hard_edges": 0,
+    "floating": 0,
+    "size_studs": [
+      2.38,
+      4.56,
+      2.69
+    ]
+  },
+  "where": [],
+  "silhouette": {
+    "three_quarter": {
+      "fill": 0.521,
+      "complexity": 1.7,
+      "aspect": 1.05,
+      "hole_px": 0
+    },
+    "side": {
+      "fill": 0.491,
+      "complexity": 3.27,
+      "aspect": 1.62,
+      "hole_px": 136
+    },
+    "back": {
+      "fill": 0.692,
+      "complexity": 1.47,
+      "aspect": 0.93,
+      "hole_px": 0
+    }
+  },
+  "glb_check": [],
+  "verdict": "PASS"
+}

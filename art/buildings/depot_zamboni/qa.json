@@ -1,0 +1,56 @@
+{
+  "errors": [],
+  "warnings": [],
+  "stats": {
+    "tris": 12812,
+    "quads": 4064,
+    "ngons": 356,
+    "materials": [
+      "BarnRed",
+      "Glow",
+      "Ice",
+      "Roof",
+      "Snow",
+      "Stone",
+      "Trim",
+      "WoodDark"
+    ],
+    "objects": 8,
+    "islands": 207,
+    "non_manifold_edges": 0,
+    "flipped": 0,
+    "slivers": 0,
+    "self_intersections": 0,
+    "spikes": 0,
+    "hard_edges": 0,
+    "floating": 0,
+    "size_studs": [
+      17.14,
+      14.4,
+      8.79
+    ]
+  },
+  "where": [],
+  "silhouette": {
+    "three_quarter": {
+      "fill": 0.553,
+      "complexity": 1.34,
+      "aspect": 1.38,
+      "hole_px": 0
+    },
+    "side": {
+      "fill": 0.667,
+      "complexity": 1.8,
+      "aspect": 1.6,
+      "hole_px": 0
+    },
+    "back": {
+      "fill": 0.629,
+      "complexity": 1.35,
+      "aspect": 1.6,
+      "hole_px": 0
+    }
+  },
+  "glb_check": [],
+  "verdict": "PASS"
+}

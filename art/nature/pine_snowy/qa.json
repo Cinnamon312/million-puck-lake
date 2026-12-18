@@ -1,0 +1,52 @@
+{
+  "errors": [],
+  "warnings": [],
+  "stats": {
+    "tris": 1032,
+    "quads": 377,
+    "ngons": 19,
+    "materials": [
+      "Bark",
+      "Needles",
+      "NeedlesDark",
+      "Snow"
+    ],
+    "objects": 4,
+    "islands": 11,
+    "non_manifold_edges": 0,
+    "flipped": 0,
+    "slivers": 0,
+    "self_intersections": 0,
+    "spikes": 0,
+    "hard_edges": 0,
+    "floating": 0,
+    "size_studs": [
+      5.09,
+      5.22,
+      8.3
+    ]
+  },
+  "where": [],
+  "silhouette": {
+    "three_quarter": {
+      "fill": 0.493,
+      "complexity": 1.75,
+      "aspect": 0.59,
+      "hole_px": 0
+    },
+    "side": {
+      "fill": 0.452,
+      "complexity": 2.34,
+      "aspect": 0.59,
+      "hole_px": 0
+    },
+    "back": {
+      "fill": 0.484,
+      "complexity": 1.94,
+      "aspect": 0.59,
+      "hole_px": 0
+    }
+  },
+  "glb_check": [],
+  "verdict": "PASS"
+}

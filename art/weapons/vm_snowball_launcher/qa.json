@@ -1,0 +1,56 @@
+{
+  "errors": [],
+  "warnings": [],
+  "stats": {
+    "tris": 5476,
+    "quads": 2168,
+    "ngons": 54,
+    "materials": [
+      "Accent",
+      "Body",
+      "Cuff",
+      "Dark",
+      "Mitten",
+      "Sleeve",
+      "Snow",
+      "Steel"
+    ],
+    "objects": 8,
+    "islands": 43,
+    "non_manifold_edges": 0,
+    "flipped": 0,
+    "slivers": 0,
+    "self_intersections": 0,
+    "spikes": 0,
+    "hard_edges": 0,
+    "floating": 0,
+    "size_studs": [
+      0.74,
+      1.48,
+      0.75
+    ]
+  },
+  "where": [],
+  "silhouette": {
+    "three_quarter": {
+      "fill": 0.47,
+      "complexity": 2.91,
+      "aspect": 2.14,
+      "hole_px": 240
+    },
+    "side": {
+      "fill": 0.343,
+      "complexity": 3.1,
+      "aspect": 1.98,
+      "hole_px": 25
+    },
+    "back": {
+      "fill": 0.416,
+      "complexity": 3.07,
+      "aspect": 0.86,
+      "hole_px": 215
+    }
+  },
+  "glb_check": [],
+  "verdict": "PASS"
+}

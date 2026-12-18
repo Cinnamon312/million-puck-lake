@@ -1,0 +1,124 @@
+{
+  "id": "zamboni_classic",
+  "category": "vehicles",
+  "style": "cozy-winter-sunset",
+  "budget_tris": 15000,
+  "tier": "hero",
+  "size_studs": [
+    2.38,
+    4.56,
+    2.69
+  ],
+  "intent": "Toy-like ice resurfacer: tank, open deck, beacon; drivable + depot prop",
+  "max_materials": 7,
+  "allow_see_through": true,
+  "version": 1,
+  "hash": "d77495329921",
+  "status": "experimental",
+  "review": null,
+  "tris": 5300,
+  "materials": [
+    "Blue",
+    "Dark",
+    "Lamp",
+    "Signal",
+    "Steel",
+    "Towel",
+    "White"
+  ],
+  "units": "1 unit = 1 stud; base at y=0, centred; front = Roblox -Z",
+  "parts": [
+    {
+      "name": "Blue",
+      "material": "SmoothPlastic",
+      "color": "#2F6FC9",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 540,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "White",
+      "material": "SmoothPlastic",
+      "color": "#F3F5F8",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 944,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Dark",
+      "material": "SmoothPlastic",
+      "color": "#2A2C33",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 2164,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Steel",
+      "material": "SmoothPlastic",
+      "color": "#9AA4B4",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 1260,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Lamp",
+      "material": "SmoothPlastic",
+      "color": "#FFF2C8",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 232,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Signal",
+      "material": "SmoothPlastic",
+      "color": "#FF7A2C",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 116,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Towel",
+      "material": "SmoothPlastic",
+      "color": "#9FD3F5",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 44,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    }
+  ],
+  "files": {
+    "blend": "zamboni_classic.blend",
+    "glb": "export/zamboni_classic.glb",
+    "preview_json": "export/zamboni_classic.preview.json",
+    "previews": {
+      "three_quarter": "previews/three_quarter.png",
+      "side": "previews/side.png",
+      "back": "previews/back.png",
+      "closeup": "previews/closeup.png"
+    },
+    "sheet": "previews/sheet.png"
+  },
+  "textures": [],
+  "roblox_asset_id": null,
+  "qa": "PASS"
+}

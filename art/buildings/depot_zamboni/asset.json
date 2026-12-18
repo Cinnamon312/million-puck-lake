@@ -1,0 +1,135 @@
+{
+  "id": "depot_zamboni",
+  "category": "buildings",
+  "style": "cozy-winter-sunset",
+  "budget_tris": 15000,
+  "tier": "hero",
+  "size_studs": [
+    17.14,
+    14.4,
+    8.79
+  ],
+  "intent": "Red barn depot: snowy roof, icicles, glowing garage door, string lights",
+  "max_materials": 8,
+  "version": 1,
+  "hash": "78f295b04131",
+  "status": "experimental",
+  "review": null,
+  "tris": 12812,
+  "materials": [
+    "BarnRed",
+    "Glow",
+    "Ice",
+    "Roof",
+    "Snow",
+    "Stone",
+    "Trim",
+    "WoodDark"
+  ],
+  "units": "1 unit = 1 stud; base at y=0, centred; front = Roblox -Z",
+  "parts": [
+    {
+      "name": "BarnRed",
+      "material": "SmoothPlastic",
+      "color": "#B5523B",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 3048,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Trim",
+      "material": "SmoothPlastic",
+      "color": "#F3EEE4",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 1256,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "WoodDark",
+      "material": "SmoothPlastic",
+      "color": "#5E3A24",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 1568,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Roof",
+      "material": "SmoothPlastic",
+      "color": "#4A2E2A",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 148,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Snow",
+      "material": "SmoothPlastic",
+      "color": "#F2F6FF",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 2256,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Glow",
+      "material": "SmoothPlastic",
+      "color": "#FFC86A",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 2360,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Ice",
+      "material": "SmoothPlastic",
+      "color": "#9FD3F5",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 2088,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Stone",
+      "material": "SmoothPlastic",
+      "color": "#7A7F8C",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 88,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    }
+  ],
+  "files": {
+    "blend": "depot_zamboni.blend",
+    "glb": "export/depot_zamboni.glb",
+    "preview_json": "export/depot_zamboni.preview.json",
+    "previews": {
+      "three_quarter": "previews/three_quarter.png",
+      "side": "previews/side.png",
+      "back": "previews/back.png",
+      "closeup": "previews/closeup.png"
+    },
+    "sheet": "previews/sheet.png"
+  },
+  "textures": [],
+  "roblox_asset_id": null,
+  "qa": "PASS"
+}

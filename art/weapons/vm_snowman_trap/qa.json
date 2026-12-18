@@ -1,0 +1,57 @@
+{
+  "errors": [],
+  "warnings": [],
+  "stats": {
+    "tris": 4100,
+    "quads": 1168,
+    "ngons": 33,
+    "materials": [
+      "Carrot",
+      "Cuff",
+      "Dark",
+      "Glow",
+      "Mitten",
+      "Red",
+      "Sleeve",
+      "Snow",
+      "Wood"
+    ],
+    "objects": 9,
+    "islands": 42,
+    "non_manifold_edges": 0,
+    "flipped": 0,
+    "slivers": 0,
+    "self_intersections": 0,
+    "spikes": 0,
+    "hard_edges": 0,
+    "floating": 0,
+    "size_studs": [
+      0.36,
+      0.99,
+      0.97
+    ]
+  },
+  "where": [],
+  "silhouette": {
+    "three_quarter": {
+      "fill": 0.35,
+      "complexity": 3.13,
+      "aspect": 1.14,
+      "hole_px": 37
+    },
+    "side": {
+      "fill": 0.248,
+      "complexity": 2.93,
+      "aspect": 1.01,
+      "hole_px": 9
+    },
+    "back": {
+      "fill": 0.323,
+      "complexity": 3.31,
+      "aspect": 0.54,
+      "hole_px": 0
+    }
+  },
+  "glb_check": [],
+  "verdict": "PASS"
+}

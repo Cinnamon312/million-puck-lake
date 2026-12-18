@@ -1,0 +1,87 @@
+{
+  "id": "pine_snowy",
+  "category": "nature",
+  "style": "cozy-winter-sunset",
+  "budget_tris": 1200,
+  "tier": "prop",
+  "size_studs": [
+    5.09,
+    5.22,
+    8.3
+  ],
+  "intent": "Instanced snowy pine: 4 scalloped drooping tiers, dripping snow caps",
+  "variations": "random yaw + scale 0.8-1.7 per instance",
+  "version": 1,
+  "hash": "601798a5ae40",
+  "status": "experimental",
+  "review": null,
+  "tris": 1032,
+  "materials": [
+    "Bark",
+    "Needles",
+    "NeedlesDark",
+    "Snow"
+  ],
+  "units": "1 unit = 1 stud; base at y=0, centred; front = Roblox -Z",
+  "parts": [
+    {
+      "name": "Bark",
+      "material": "SmoothPlastic",
+      "color": "#5E3A24",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 76,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Needles",
+      "material": "SmoothPlastic",
+      "color": "#2D5A4E",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 268,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "NeedlesDark",
+      "material": "SmoothPlastic",
+      "color": "#244A41",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 216,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Snow",
+      "material": "SmoothPlastic",
+      "color": "#F2F6FF",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 472,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    }
+  ],
+  "files": {
+    "blend": "pine_snowy.blend",
+    "glb": "export/pine_snowy.glb",
+    "preview_json": "export/pine_snowy.preview.json",
+    "previews": {
+      "three_quarter": "previews/three_quarter.png",
+      "side": "previews/side.png",
+      "back": "previews/back.png",
+      "closeup": "previews/closeup.png"
+    },
+    "sheet": "previews/sheet.png"
+  },
+  "textures": [],
+  "roblox_asset_id": null,
+  "qa": "PASS"
+}

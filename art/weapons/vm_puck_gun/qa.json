@@ -1,0 +1,57 @@
+{
+  "errors": [],
+  "warnings": [],
+  "stats": {
+    "tris": 5224,
+    "quads": 2108,
+    "ngons": 60,
+    "materials": [
+      "Body",
+      "Cream",
+      "Cuff",
+      "Dark",
+      "Mitten",
+      "Rubber",
+      "Sleeve",
+      "Steel",
+      "Wood"
+    ],
+    "objects": 9,
+    "islands": 53,
+    "non_manifold_edges": 0,
+    "flipped": 0,
+    "slivers": 0,
+    "self_intersections": 0,
+    "spikes": 0,
+    "hard_edges": 0,
+    "floating": 0,
+    "size_studs": [
+      0.74,
+      1.58,
+      0.74
+    ]
+  },
+  "where": [],
+  "silhouette": {
+    "three_quarter": {
+      "fill": 0.462,
+      "complexity": 2.9,
+      "aspect": 2.05,
+      "hole_px": 0
+    },
+    "side": {
+      "fill": 0.33,
+      "complexity": 3.8,
+      "aspect": 2.13,
+      "hole_px": 51
+    },
+    "back": {
+      "fill": 0.436,
+      "complexity": 3.01,
+      "aspect": 0.88,
+      "hole_px": 0
+    }
+  },
+  "glb_check": [],
+  "verdict": "PASS"
+}

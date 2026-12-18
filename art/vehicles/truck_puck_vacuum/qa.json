@@ -1,0 +1,55 @@
+{
+  "errors": [],
+  "warnings": [],
+  "stats": {
+    "tris": 12324,
+    "quads": 5358,
+    "ngons": 88,
+    "materials": [
+      "Dark",
+      "Lamp",
+      "Signal",
+      "Steel",
+      "Tank",
+      "Tire",
+      "Yellow"
+    ],
+    "objects": 7,
+    "islands": 85,
+    "non_manifold_edges": 0,
+    "flipped": 0,
+    "slivers": 0,
+    "self_intersections": 0,
+    "spikes": 0,
+    "hard_edges": 0,
+    "floating": 0,
+    "size_studs": [
+      3.12,
+      7.6,
+      3.27
+    ]
+  },
+  "where": [],
+  "silhouette": {
+    "three_quarter": {
+      "fill": 0.539,
+      "complexity": 3.92,
+      "aspect": 1.04,
+      "hole_px": 4425
+    },
+    "side": {
+      "fill": 0.708,
+      "complexity": 7.09,
+      "aspect": 2.22,
+      "hole_px": 4942
+    },
+    "back": {
+      "fill": 0.665,
+      "complexity": 3.02,
+      "aspect": 1.0,
+      "hole_px": 2266
+    }
+  },
+  "glb_check": [],
+  "verdict": "PASS"
+}

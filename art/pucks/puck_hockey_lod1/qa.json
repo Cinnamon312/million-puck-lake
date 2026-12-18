@@ -1,0 +1,115 @@
+{
+  "errors": [],
+  "warnings": [],
+  "stats": {
+    "tris": 16,
+    "quads": 6,
+    "ngons": 1,
+    "materials": [
+      "Rubber",
+      "RubberTop"
+    ],
+    "objects": 2,
+    "islands": 1,
+    "non_manifold_edges": 6,
+    "flipped": 0,
+    "slivers": 0,
+    "self_intersections": 0,
+    "spikes": 0,
+    "hard_edges": 6,
+    "floating": 0,
+    "size_studs": [
+      0.34,
+      0.29,
+      0.06
+    ]
+  },
+  "where": [
+    [
+      "non_manifold",
+      [
+        0.13,
+        0.07,
+        0.0
+      ]
+    ],
+    [
+      "non_manifold",
+      [
+        0.0,
+        0.15,
+        0.0
+      ]
+    ],
+    [
+      "non_manifold",
+      [
+        -0.13,
+        0.07,
+        0.0
+      ]
+    ],
+    [
+      "non_manifold",
+      [
+        -0.13,
+        -0.07,
+        0.0
+      ]
+    ],
+    [
+      "hard_edge",
+      [
+        0.13,
+        0.07,
+        0.06
+      ]
+    ],
+    [
+      "hard_edge",
+      [
+        0.0,
+        0.15,
+        0.06
+      ]
+    ],
+    [
+      "hard_edge",
+      [
+        -0.13,
+        0.07,
+        0.06
+      ]
+    ],
+    [
+      "hard_edge",
+      [
+        -0.13,
+        -0.07,
+        0.06
+      ]
+    ]
+  ],
+  "silhouette": {
+    "three_quarter": {
+      "fill": 0.78,
+      "complexity": 1.08,
+      "aspect": 1.6,
+      "hole_px": 0
+    },
+    "side": {
+      "fill": 0.858,
+      "complexity": 1.5,
+      "aspect": 2.76,
+      "hole_px": 0
+    },
+    "back": {
+      "fill": 0.802,
+      "complexity": 1.2,
+      "aspect": 1.9,
+      "hole_px": 0
+    }
+  },
+  "glb_check": [],
+  "verdict": "PASS"
+}

@@ -1,0 +1,140 @@
+{
+  "id": "vm_hockey_stick",
+  "category": "tools",
+  "style": "cozy-winter-sunset",
+  "budget_tris": 4000,
+  "tier": "prop",
+  "size_studs": [
+    0.85,
+    2.36,
+    0.68
+  ],
+  "intent": "First-person hockey stick in knit mittens (camera-space viewmodel)",
+  "fill_range": [
+    0.03,
+    0.9
+  ],
+  "max_complexity": 12.0,
+  "max_materials": 8,
+  "version": 4,
+  "hash": "10ad34862c63",
+  "status": "experimental",
+  "review": null,
+  "tris": 1648,
+  "materials": [
+    "Cuff",
+    "Decal",
+    "Inlay",
+    "Mitten",
+    "Sleeve",
+    "TapeBlack",
+    "TapeWhite",
+    "Wood"
+  ],
+  "units": "1 unit = 1 stud; base at y=0, centred; front = Roblox -Z",
+  "parts": [
+    {
+      "name": "Wood",
+      "material": "SmoothPlastic",
+      "color": "#C8995A",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 88,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Inlay",
+      "material": "SmoothPlastic",
+      "color": "#5E3A24",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 88,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "TapeBlack",
+      "material": "SmoothPlastic",
+      "color": "#1E1F24",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 156,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "TapeWhite",
+      "material": "SmoothPlastic",
+      "color": "#F2F0EA",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 608,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Decal",
+      "material": "SmoothPlastic",
+      "color": "#C8372D",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 44,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Mitten",
+      "material": "SmoothPlastic",
+      "color": "#D8453A",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 200,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Cuff",
+      "material": "SmoothPlastic",
+      "color": "#F2EBDD",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 232,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Sleeve",
+      "material": "SmoothPlastic",
+      "color": "#2F6FC9",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 232,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    }
+  ],
+  "files": {
+    "blend": "vm_hockey_stick.blend",
+    "glb": "export/vm_hockey_stick.glb",
+    "preview_json": "export/vm_hockey_stick.preview.json",
+    "previews": {
+      "three_quarter": "previews/three_quarter.png",
+      "side": "previews/side.png",
+      "back": "previews/back.png",
+      "closeup": "previews/closeup.png"
+    },
+    "sheet": "previews/sheet.png"
+  },
+  "textures": [],
+  "roblox_asset_id": null,
+  "qa": "PASS"
+}

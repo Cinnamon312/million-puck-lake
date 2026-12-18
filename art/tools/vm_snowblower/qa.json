@@ -1,0 +1,56 @@
+{
+  "errors": [],
+  "warnings": [],
+  "stats": {
+    "tris": 5676,
+    "quads": 2418,
+    "ngons": 52,
+    "materials": [
+      "Cuff",
+      "Dark",
+      "Lamp",
+      "Mitten",
+      "Orange",
+      "Sleeve",
+      "Steel",
+      "Tire"
+    ],
+    "objects": 8,
+    "islands": 62,
+    "non_manifold_edges": 0,
+    "flipped": 0,
+    "slivers": 0,
+    "self_intersections": 0,
+    "spikes": 0,
+    "hard_edges": 0,
+    "floating": 0,
+    "size_studs": [
+      1.09,
+      2.36,
+      1.04
+    ]
+  },
+  "where": [],
+  "silhouette": {
+    "three_quarter": {
+      "fill": 0.392,
+      "complexity": 5.16,
+      "aspect": 1.45,
+      "hole_px": 7166
+    },
+    "side": {
+      "fill": 0.358,
+      "complexity": 6.58,
+      "aspect": 2.35,
+      "hole_px": 1804
+    },
+    "back": {
+      "fill": 0.365,
+      "complexity": 5.62,
+      "aspect": 0.9,
+      "hole_px": 688
+    }
+  },
+  "glb_check": [],
+  "verdict": "PASS"
+}

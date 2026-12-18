@@ -1,0 +1,56 @@
+{
+  "errors": [],
+  "warnings": [],
+  "stats": {
+    "tris": 3228,
+    "quads": 1354,
+    "ngons": 38,
+    "materials": [
+      "Aluminium",
+      "Cuff",
+      "Grip",
+      "Mitten",
+      "Sleeve",
+      "Steel",
+      "Wear",
+      "Wood"
+    ],
+    "objects": 8,
+    "islands": 29,
+    "non_manifold_edges": 0,
+    "flipped": 0,
+    "slivers": 0,
+    "self_intersections": 0,
+    "spikes": 0,
+    "hard_edges": 0,
+    "floating": 0,
+    "size_studs": [
+      1.02,
+      2.24,
+      0.55
+    ]
+  },
+  "where": [],
+  "silhouette": {
+    "three_quarter": {
+      "fill": 0.23,
+      "complexity": 4.99,
+      "aspect": 2.27,
+      "hole_px": 67
+    },
+    "side": {
+      "fill": 0.288,
+      "complexity": 4.99,
+      "aspect": 3.88,
+      "hole_px": 41
+    },
+    "back": {
+      "fill": 0.274,
+      "complexity": 5.0,
+      "aspect": 1.8,
+      "hole_px": 1906
+    }
+  },
+  "glb_check": [],
+  "verdict": "PASS"
+}

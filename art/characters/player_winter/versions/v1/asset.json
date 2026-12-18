@@ -1,0 +1,147 @@
+{
+  "id": "player_winter",
+  "category": "characters",
+  "style": "cozy-winter-sunset",
+  "budget_tris": 12000,
+  "tier": "hero",
+  "size_studs": [
+    1.02,
+    0.43,
+    1.95
+  ],
+  "intent": "Rink kid: puffer jacket, beanie + goggles, scarf, hockey skates; jointed rig",
+  "max_materials": 9,
+  "version": 1,
+  "hash": "e421754ed2d5",
+  "status": "experimental",
+  "review": null,
+  "tris": 10344,
+  "materials": [
+    "Blush",
+    "Cream",
+    "Dark",
+    "Jacket",
+    "Knit",
+    "Pants",
+    "Scarf",
+    "Skin",
+    "Steel"
+  ],
+  "units": "1 unit = 1 stud; base at y=0, centred; front = Roblox -Z",
+  "parts": [
+    {
+      "name": "Jacket",
+      "material": "SmoothPlastic",
+      "color": "#2F6FC9",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 2288,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Pants",
+      "material": "SmoothPlastic",
+      "color": "#2B3150",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 908,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Skin",
+      "material": "SmoothPlastic",
+      "color": "#F2C29E",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 556,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Knit",
+      "material": "SmoothPlastic",
+      "color": "#D8453A",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 1202,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Cream",
+      "material": "SmoothPlastic",
+      "color": "#F2EBDD",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 2610,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Scarf",
+      "material": "SmoothPlastic",
+      "color": "#F2B42A",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 540,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Dark",
+      "material": "SmoothPlastic",
+      "color": "#1E1F24",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 1848,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Steel",
+      "material": "SmoothPlastic",
+      "color": "#9AA4B4",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 152,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Blush",
+      "material": "SmoothPlastic",
+      "color": "#E9877F",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 240,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    }
+  ],
+  "files": {
+    "blend": "player_winter.blend",
+    "glb": "export/player_winter.glb",
+    "preview_json": "export/player_winter.preview.json",
+    "previews": {
+      "three_quarter": "previews/three_quarter.png",
+      "side": "previews/side.png",
+      "back": "previews/back.png",
+      "closeup": "previews/closeup.png"
+    },
+    "sheet": "previews/sheet.png"
+  },
+  "textures": [],
+  "roblox_asset_id": null,
+  "qa": "PASS"
+}

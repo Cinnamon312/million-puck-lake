@@ -1,0 +1,129 @@
+{
+  "id": "vm_ice_grenade",
+  "category": "weapons",
+  "style": "cozy-winter-sunset",
+  "budget_tris": 4500,
+  "tier": "prop",
+  "size_studs": [
+    0.34,
+    0.95,
+    0.76
+  ],
+  "intent": "First-person ice-crystal grenade in a knit mitten",
+  "fill_range": [
+    0.03,
+    0.9
+  ],
+  "max_complexity": 14.0,
+  "max_materials": 8,
+  "allow_see_through": true,
+  "version": 1,
+  "hash": "c0918ae60983",
+  "status": "experimental",
+  "review": null,
+  "tris": 2828,
+  "materials": [
+    "Accent",
+    "Cuff",
+    "Glow",
+    "Ice",
+    "Mitten",
+    "Sleeve",
+    "Steel"
+  ],
+  "units": "1 unit = 1 stud; base at y=0, centred; front = Roblox -Z",
+  "parts": [
+    {
+      "name": "Ice",
+      "material": "SmoothPlastic",
+      "color": "#9FD3F5",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 464,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Glow",
+      "material": "SmoothPlastic",
+      "color": "#D8F4FF",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 188,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Steel",
+      "material": "SmoothPlastic",
+      "color": "#9AA4B4",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 888,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Accent",
+      "material": "SmoothPlastic",
+      "color": "#C8372D",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 44,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Mitten",
+      "material": "SmoothPlastic",
+      "color": "#D8453A",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 348,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Cuff",
+      "material": "SmoothPlastic",
+      "color": "#F2EBDD",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 536,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "Sleeve",
+      "material": "SmoothPlastic",
+      "color": "#2F6FC9",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 360,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    }
+  ],
+  "files": {
+    "blend": "vm_ice_grenade.blend",
+    "glb": "export/vm_ice_grenade.glb",
+    "preview_json": "export/vm_ice_grenade.preview.json",
+    "previews": {
+      "three_quarter": "previews/three_quarter.png",
+      "side": "previews/side.png",
+      "back": "previews/back.png",
+      "closeup": "previews/closeup.png"
+    },
+    "sheet": "previews/sheet.png"
+  },
+  "textures": [],
+  "roblox_asset_id": null,
+  "qa": "PASS"
+}

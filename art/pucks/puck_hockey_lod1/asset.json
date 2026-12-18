@@ -1,0 +1,68 @@
+{
+  "id": "puck_hockey_lod1",
+  "category": "pucks",
+  "style": "cozy-winter-sunset",
+  "budget_tris": 20,
+  "tier": "collectible",
+  "size_studs": [
+    0.34,
+    0.29,
+    0.06
+  ],
+  "intent": "Hockey puck LOD1: 16-tri hex prism for distant piles",
+  "allow_open": true,
+  "allow_hard_edges": true,
+  "fill_range": [
+    0.2,
+    0.97
+  ],
+  "version": 1,
+  "hash": "842e924db87e",
+  "status": "experimental",
+  "review": null,
+  "tris": 16,
+  "materials": [
+    "Rubber",
+    "RubberTop"
+  ],
+  "units": "1 unit = 1 stud; base at y=0, centred; front = Roblox -Z",
+  "parts": [
+    {
+      "name": "Rubber",
+      "material": "SmoothPlastic",
+      "color": "#24262D",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 12,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    },
+    {
+      "name": "RubberTop",
+      "material": "SmoothPlastic",
+      "color": "#30333C",
+      "transparency": 0.0,
+      "reflectance": 0.0,
+      "tris": 4,
+      "uv": false,
+      "fidelity": "Hull",
+      "collide": true
+    }
+  ],
+  "files": {
+    "blend": "puck_hockey_lod1.blend",
+    "glb": "export/puck_hockey_lod1.glb",
+    "preview_json": "export/puck_hockey_lod1.preview.json",
+    "previews": {
+      "three_quarter": "previews/three_quarter.png",
+      "side": "previews/side.png",
+      "back": "previews/back.png",
+      "closeup": "previews/closeup.png"
+    },
+    "sheet": "previews/sheet.png"
+  },
+  "textures": [],
+  "roblox_asset_id": null,
+  "qa": "PASS"
+}
